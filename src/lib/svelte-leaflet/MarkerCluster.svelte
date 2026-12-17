@@ -1,8 +1,6 @@
 <script lang="ts">
-	import L, { Map } from 'leaflet';
-	import type { MarkerClusterGroup, MarkerClusterGroupOptions } from 'leaflet';
-	import 'leaflet.markercluster';
-	import 'leaflet.markercluster/dist/MarkerCluster.css';
+	import { Map } from 'leaflet';
+	import { MarkerClusterGroup, type MarkerClusterGroupOptions } from 'leaflet.markercluster';
 	import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
 
 	import { getContext, onDestroy, onMount, setContext, type Snippet } from 'svelte';
@@ -35,7 +33,7 @@
 	});
 
 	onMount(() => {
-		markerCluster = new L.MarkerClusterGroup(options);
+		markerCluster = new MarkerClusterGroup(options);
 		eventBridge = new EventBridge(markerCluster);
 		eventBridge.addEvents(restProps);
 		ready = true;
