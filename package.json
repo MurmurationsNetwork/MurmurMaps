@@ -80,7 +80,7 @@
 		"diff": "^9.0.0",
 		"drizzle-orm": "^0.45.4",
 		"leaflet": "^1.9.4",
-		"leaflet.markercluster": "^1.5.3",
+		"leaflet.markercluster": "^2.0.0",
 		"paneforge": "1.0.2",
 		"resend": "^6.39.0",
 		"uint8arrays": "^6.1.1",

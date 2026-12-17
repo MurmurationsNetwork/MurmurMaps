@@ -1,5 +1,4 @@
 <script lang="ts">
-	import { getPublishedMapNodes } from '#lib/api/nodes.ts';
 	import { Button, buttonVariants } from '#lib/components/ui/button/index.ts';
 	import { Card, CardContent } from '#lib/components/ui/card/index.ts';
 	import { Input } from '#lib/components/ui/input/index.ts';
@@ -22,7 +21,7 @@
 
 	let { data }: { data: PageData } = $props();
 
-	let nodes: MapNode[] = $state(untrack(() => data?.nodes ?? []));
+	let nodes: MapNode[] = $derived(data?.nodes ?? []);
 	let cluster: ClusterPublic = $derived(data?.cluster);
 	let nameSearch: string = $state(untrack(() => data?.nameSearch ?? ''));
 	let tagSearch: string = $state(untrack(() => data?.tagSearch ?? ''));
@@ -30,7 +29,6 @@
 	let enumFilters: Record<string, string> = $state(untrack(() => data?.enumFilters ?? {}));
 
 	$effect(() => {
-		nodes = data?.nodes ?? [];
 		nameSearch = data?.nameSearch ?? '';
 		tagSearch = data?.tagSearch ?? '';
 		enumFilters = data?.enumFilters ?? {};
@@ -81,12 +79,20 @@
 	}
 
 	$effect(() => {
-		untrack(() => {
-			reloadData();
-		});
+		const group = clusterInstance;
+		if (!group || !nodes.length) return;
+
+		group.clearLayers();
+		group.addLayers(
+			nodes.map((node) =>
+				L.marker([node.lat, node.lon], { title: String(node.id) }).bindPopup(
+					createPopupContent(node)
+				)
+			)
+		);
 	});
 
-	async function reloadData() {
+	function reloadData() {
 		const query = new SvelteURLSearchParams();
 		if (nameSearch) query.set('name', nameSearch);
 		if (tagSearch) query.set('tags', tagSearch);
@@ -99,29 +105,6 @@
 		}
 
 		goto(`?${query.toString()}`, { replace: true, reset: false });
-
-		if (cluster?.clusterUuid) {
-			const { data: mapNodes } = await getPublishedMapNodes(
-				cluster.clusterUuid,
-				nameSearch,
-				tagSearch,
-				enumFilters,
-				fetch
-			);
-			nodes = mapNodes;
-
-			// Clear + Add markers manually
-			if (clusterInstance) {
-				clusterInstance.clearLayers();
-
-				mapNodes?.forEach((node) => {
-					const marker = L.marker([node.lat, node.lon], {
-						title: String(node.id)
-					}).bindPopup(createPopupContent(node));
-					clusterInstance?.addLayer(marker);
-				});
-			}
-		}
 	}
 
 	function clearFilters() {
@@ -294,8 +277,9 @@
 								Search
 							</Button>
 							{#if hasActiveFilters()}
-								<Button type="button" variant="outline" onclick={clearFilters}>Clear Filters</Button
-								>
+								<Button type="button" variant="outline" onclick={clearFilters}>
+									Clear Filters
+								</Button>
 							{/if}
 						</div>
 					</form>
