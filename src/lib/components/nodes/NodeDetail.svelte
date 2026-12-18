@@ -82,21 +82,23 @@
 																	</ul>
 																{/if}
 															{:else if typeof subValue === 'object' && subValue !== null}
-																<span class="text-muted-foreground font-mono text-xs"
-																	>{JSON.stringify(subValue)}</span
-																>
+																<span class="text-muted-foreground font-mono text-xs">
+																	{JSON.stringify(subValue)}
+																</span>
 															{:else if typeof subValue === 'string'}
 																{#if isValidUrl(subValue)}
 																	<a
 																		href={subValue}
 																		target="_blank"
 																		rel="noopener noreferrer"
-																		class="underline break-words">{subValue}</a
+																		class="underline break-words"
 																	>
+																		{subValue}
+																	</a>
 																{:else if isValidEmail(subValue)}
-																	<a href={`mailto:${subValue}`} class="underline break-words"
-																		>{subValue}</a
-																	>
+																	<a href={`mailto:${subValue}`} class="underline break-words">
+																		{subValue}
+																	</a>
 																{:else}
 																	<span class="text-muted-foreground">{subValue}</span>
 																{/if}
@@ -134,17 +136,19 @@
 											</ul>
 										{/if}
 									{:else if typeof subValue === 'object' && subValue !== null}
-										<span class="text-muted-foreground font-mono text-xs"
-											>{JSON.stringify(subValue)}</span
-										>
+										<span class="text-muted-foreground font-mono text-xs">
+											{JSON.stringify(subValue)}
+										</span>
 									{:else if typeof subValue === 'string'}
 										{#if isValidUrl(subValue)}
 											<a
 												href={subValue}
 												target="_blank"
 												rel="noopener noreferrer"
-												class="underline break-words">{subValue}</a
+												class="underline break-words"
 											>
+												{subValue}
+											</a>
 										{:else if isValidEmail(subValue)}
 											<a href={`mailto:${subValue}`} class="underline break-words">{subValue}</a>
 										{:else}
@@ -162,8 +166,10 @@
 								href={value}
 								target="_blank"
 								rel="noopener noreferrer"
-								class="underline break-words">{value}</a
+								class="underline break-words"
 							>
+								{value}
+							</a>
 						{:else if isValidEmail(value)}
 							<a href={`mailto:${value}`} class="underline break-words">{value}</a>
 						{:else}

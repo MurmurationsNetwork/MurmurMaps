@@ -252,8 +252,9 @@
 
 	<p class="mb-6">
 		Manage the nodes to display in your cluster. You can learn more
-		<a href="https://docs.murmurations.network" class="text-primary hover:underline">in the docs</a
-		>.
+		<a href="https://docs.murmurations.network" class="text-primary hover:underline">
+			in the docs
+		</a>.
 	</p>
 
 	<div class="overflow-hidden rounded-md border">
@@ -308,8 +309,10 @@
 									href={node.profileUrl}
 									target="_blank"
 									rel="noreferrer"
-									class="text-blue-500 underline">{node.profileUrl}</a
+									class="text-blue-500 underline"
 								>
+									{node.profileUrl}
+								</a>
 							</Table.Cell>
 							<Table.Cell class="capitalize">
 								{node.status}

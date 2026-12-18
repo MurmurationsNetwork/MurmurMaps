@@ -4,12 +4,12 @@ export type SourceIndex = typeof sourceIndexes.$inferSelect;
 
 export type SourceIndexInsert = typeof sourceIndexes.$inferInsert;
 
-export type SourceIndexCreateInput = Omit<SourceIndexInsert, 'id' | 'createdAt' | 'updatedAt'>;
-
-export type SourceIndexUpdateInput = Pick<
+export type SourceIndexCreateInput = Pick<
 	SourceIndex,
 	'url' | 'label' | 'libraryUrl' | 'dataProxyUrl'
 >;
+
+export type SourceIndexUpdateInput = SourceIndexCreateInput;
 
 export type SourceIndexDbUpdateInput = Pick<
 	SourceIndex,

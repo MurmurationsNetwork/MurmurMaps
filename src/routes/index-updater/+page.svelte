@@ -283,8 +283,10 @@
 			</h2>
 			<p class="text-gray-700 dark:text-gray-300 mb-4">
 				Remove your profile from your website first (it should return a <code
-					class="bg-gray-100 dark:bg-gray-800 px-1 py-0.5 rounded text-sm">404 Not Found</code
-				> status code) and then submit it here to delete it from the Index.
+					class="bg-gray-100 dark:bg-gray-800 px-1 py-0.5 rounded text-sm"
+				>
+					404 Not Found
+				</code> status code) and then submit it here to delete it from the Index.
 			</p>
 			<div class="space-y-4">
 				<Input

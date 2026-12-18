@@ -165,8 +165,7 @@
 				maxlength={field.maxLength}
 				pattern={field.pattern}
 				value={$fieldValue[fieldName] ?? ''}
-				on:input={(e) =>
-					fieldValue.update((v) => ({ ...v, [fieldName]: (e.target as HTMLInputElement).value }))}
+				oninput={(e) => fieldValue.update((v) => ({ ...v, [fieldName]: e.currentTarget.value }))}
 				class="w-full"
 			/>
 			{#if !hideDescription && field.description}
@@ -194,10 +193,10 @@
 				min={field.minimum}
 				max={field.maximum}
 				value={$fieldValue[fieldName] ?? ''}
-				on:input={(e) =>
+				oninput={(e) =>
 					fieldValue.update((v) => ({
 						...v,
-						[fieldName]: (e.target as HTMLInputElement).valueAsNumber
+						[fieldName]: e.currentTarget.valueAsNumber
 					}))}
 				class="w-full"
 			/>

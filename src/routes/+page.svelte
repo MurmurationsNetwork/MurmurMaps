@@ -54,11 +54,11 @@
 			<Alert
 				class="bg-blue-50 border-blue-200 text-blue-800 dark:bg-blue-950 dark:border-blue-800 dark:text-blue-200 mb-4"
 			>
-				<AlertTitle
-					>You have not registered yet. <a href="/register" class="underline hover:no-underline"
-						>Click here to register</a
-					>.</AlertTitle
-				>
+				<AlertTitle>
+					You have not registered yet. <a href="/register" class="underline hover:no-underline">
+						Click here to register
+					</a>.
+				</AlertTitle>
 			</Alert>
 		{/if}
 		{#if enableSiteHints}
@@ -92,22 +92,28 @@
 									Find out more on <a
 										href="https://murmurations.network"
 										target="_blank"
-										class="text-primary hover:text-primary/80 underline">our website</a
+										class="text-primary hover:text-primary/80 underline"
 									>
+										our website
+									</a>
 									and in the
 									<a
 										href="https://docs.murmurations.network"
 										target="_blank"
-										class="text-primary hover:text-primary/80 underline">Docs</a
-									>.
+										class="text-primary hover:text-primary/80 underline"
+									>
+										Docs
+									</a>.
 								</p>
 								<p>
 									This app, and the entire Murmurations protocol, is open source. You can find the
 									source code for this app on <a
 										href="https://github.com/MurmurationsNetwork/MurmurMaps"
 										target="_blank"
-										class="text-primary hover:text-primary/80 underline">GitHub</a
-									>. Download the code and deploy it to a cloud provider (we use Cloudflare).
+										class="text-primary hover:text-primary/80 underline"
+									>
+										GitHub
+									</a>. Download the code and deploy it to a cloud provider (we use Cloudflare).
 								</p>
 							</Accordion.Content>
 						</Accordion.Item>
@@ -135,8 +141,10 @@
 												curate clusters using this instance of MurmurMaps please <a
 													href="https://murmurations.network/contact"
 													target="_blank"
-													class="text-primary hover:text-primary/80 underline">contact us</a
-												> for additional permissions.
+													class="text-primary hover:text-primary/80 underline"
+												>
+													contact us
+												</a> for additional permissions.
 											</li>
 										</ul>
 									</li>

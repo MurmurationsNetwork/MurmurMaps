@@ -337,10 +337,10 @@
 							<li>Click "Relaunch" to restart and try loading this page again.</li>
 						</ol>
 						<p>
-							<strong
-								>Or you can simply just use Firefox (Windows, Linux, Apple) or Safari (Apple)
-								instead.</strong
-							>
+							<strong>
+								Or you can simply just use Firefox (Windows, Linux, Apple) or Safari (Apple)
+								instead.
+							</strong>
 						</p>
 					</div>
 				{:else}
@@ -472,10 +472,9 @@
 												</div>
 												<div class="flex items-center">
 													{#if expiresIn > 0}
-														<span class="text-sm font-medium"
-															>Expires in: <span class="font-normal">{expiresIn} seconds</span
-															></span
-														>
+														<span class="text-sm font-medium">
+															Expires in: <span class="font-normal">{expiresIn} seconds</span>
+														</span>
 													{:else}
 														<Badge variant="destructive">Expired</Badge>
 													{/if}

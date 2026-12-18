@@ -112,8 +112,10 @@
 						Use <a
 							href="https://latlong.net"
 							target="_blank"
-							class="font-medium text-primary underline underline-offset-4">LatLong.net</a
-						> to pick a location, enter coordinates with decimals (e.g., 48.86124)
+							class="font-medium text-primary underline underline-offset-4"
+						>
+							LatLong.net
+						</a> to pick a location, enter coordinates with decimals (e.g., 48.86124)
 					</p>
 
 					<div class="grid gap-2">

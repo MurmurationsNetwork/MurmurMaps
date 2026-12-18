@@ -315,8 +315,10 @@
 											href={node.profileUrl}
 											target="_blank"
 											rel="noreferrer"
-											class="text-blue-500 underline">{node.profileUrl}</a
+											class="text-blue-500 underline"
 										>
+											{node.profileUrl}
+										</a>
 									</Table.Cell>
 									<Table.Cell class="capitalize">{node.status}</Table.Cell>
 								</Table.Row>
@@ -350,8 +352,10 @@
 											href={node.profileUrl}
 											target="_blank"
 											rel="noreferrer"
-											class="text-blue-500 underline">{node.profileUrl}</a
+											class="text-blue-500 underline"
 										>
+											{node.profileUrl}
+										</a>
 									</Table.Cell>
 									<Table.Cell class="capitalize">{node.status}</Table.Cell>
 								</Table.Row>
@@ -420,8 +424,10 @@
 											href={node.profileUrl}
 											target="_blank"
 											rel="noreferrer"
-											class="text-blue-500 underline">{node.profileUrl}</a
+											class="text-blue-500 underline"
 										>
+											{node.profileUrl}
+										</a>
 									</Table.Cell>
 									<Table.Cell class="capitalize">{node.status}</Table.Cell>
 									<Table.Cell class="capitalize">
