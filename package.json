@@ -33,7 +33,7 @@
 		"@paralleldrive/cuid2": "^3.3.0",
 		"@playwright/test": "^1.66.0",
 		"@react-email/render": "^2.3.2",
-		"@sveltejs/adapter-cloudflare": "^8.0.2",
+		"@sveltejs/adapter-cloudflare": "^10.0.1",
 		"@sveltejs/kit": "^3.5.2",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@tailwindcss/container-queries": "^0.1.1",
