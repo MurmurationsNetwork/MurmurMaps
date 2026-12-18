@@ -383,8 +383,10 @@
 										href="https://docs.murmurations.network/developers/index-api.html"
 										target="_blank"
 										rel="noreferrer"
-										class="text-primary-500 underline">the API</a
+										class="text-primary-500 underline"
 									>
+										the API
+									</a>
 								</p>
 							</Accordion.Content>
 						</Accordion.Item>

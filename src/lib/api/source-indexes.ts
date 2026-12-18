@@ -1,7 +1,7 @@
 import { request } from '#lib/api/request.ts';
 import type {
 	SourceIndex,
-	SourceIndexInsert,
+	SourceIndexCreateInput,
 	SourceIndexUpdateInput
 } from '#lib/types/source-index.d.ts';
 
@@ -11,8 +11,8 @@ export const getSourceIndexes = async (customFetch?: typeof fetch) =>
 export const getSourceIndexById = async (id: number, customFetch?: typeof fetch) =>
 	request<undefined, SourceIndex>(`/api/source-indexes/${id}`, 'GET', undefined, customFetch);
 
-export const createSourceIndex = async (data: SourceIndexInsert, customFetch?: typeof fetch) =>
-	request<SourceIndexInsert, SourceIndex>('/api/source-indexes', 'POST', data, customFetch);
+export const createSourceIndex = async (data: SourceIndexCreateInput, customFetch?: typeof fetch) =>
+	request<SourceIndexCreateInput, SourceIndex>('/api/source-indexes', 'POST', data, customFetch);
 
 export const updateSourceIndex = async (
 	id: number,

@@ -243,8 +243,9 @@
 											href="https://docs.murmurations.network/guides/create-a-profile.html#_2-hosted-by-our-profile-generator"
 											target="_blank"
 											class="text-primary hover:text-primary/80 underline"
-											>See our documentation for details</a
 										>
+											See our documentation for details
+										</a>
 									</p>
 								{:else}
 									<p class="font-medium text-foreground">No saved profiles found</p>

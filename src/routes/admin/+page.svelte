@@ -107,8 +107,9 @@
 							<a
 								href={`${cluster.indexUrl}${cluster.queryUrl}`}
 								class="text-sm text-slate-900 hover:underline dark:text-slate-50"
-								>{`${cluster.indexUrl}${cluster.queryUrl}`}</a
 							>
+								{`${cluster.indexUrl}${cluster.queryUrl}`}
+							</a>
 						</div>
 					</div>
 
@@ -149,9 +150,9 @@
 				<div class="flex flex-wrap gap-3">
 					<Button href={`/admin/clusters/${cluster.clusterUuid}/update?run=1`}>Update Nodes</Button>
 					<Button href={`/admin/clusters/${cluster.clusterUuid}/select`}>Manage Nodes</Button>
-					<Button variant="secondary" href={`/admin/clusters/${cluster.clusterUuid}/edit`}
-						>Edit Cluster</Button
-					>
+					<Button variant="secondary" href={`/admin/clusters/${cluster.clusterUuid}/edit`}>
+						Edit Cluster
+					</Button>
 					<AlertDialog.Root>
 						<AlertDialog.Trigger
 							class={buttonVariants({ variant: 'destructive' }) + ' cursor-pointer'}

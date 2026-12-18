@@ -191,9 +191,9 @@
 						</AlertDialog.Description>
 						<AlertDialog.Footer>
 							<AlertDialog.Cancel class="cursor-pointer">Cancel</AlertDialog.Cancel>
-							<AlertDialog.Action class="cursor-pointer" onclick={handleDeleteProfile}
-								>Continue</AlertDialog.Action
-							>
+							<AlertDialog.Action class="cursor-pointer" onclick={handleDeleteProfile}>
+								Continue
+							</AlertDialog.Action>
 						</AlertDialog.Footer>
 					</AlertDialog.Content>
 				</AlertDialog.Root>

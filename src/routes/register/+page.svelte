@@ -115,16 +115,17 @@
 											href="https://en.wikipedia.org/wiki/Public-key_cryptography"
 											target="_blank"
 											class="text-primary hover:text-primary/80 underline"
-											>public/private key pair</a
-										> was generated and stored safely in your browser. This key pair will be used to automatically
-										identify you here, and is much more secure than a password. Just enter a username
-										and click the button to create an account.
+										>
+											public/private key pair
+										</a> was generated and stored safely in your browser. This key pair will be used to
+										automatically identify you here, and is much more secure than a password. Just enter
+										a username and click the button to create an account.
 									</Accordion.Content>
 								</Accordion.Item>
 								<Accordion.Item value="item-2" class="border-none">
-									<Accordion.Trigger
-										>How can I access my account from another device?</Accordion.Trigger
-									>
+									<Accordion.Trigger>
+										How can I access my account from another device?
+									</Accordion.Trigger>
 									<Accordion.Content>
 										Select <b>Account > Account Settings</b> from the menu and then click the
 										<b>Generate Login Token</b> button. Copy the link and open it in a browser on another

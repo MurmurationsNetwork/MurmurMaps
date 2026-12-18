@@ -505,8 +505,9 @@
 								<Select.Group>
 									<Select.Label
 										class="px-2 py-1.5 text-sm font-semibold text-slate-900 dark:text-slate-50"
-										>Available Accounts</Select.Label
 									>
+										Available Accounts
+									</Select.Label>
 									{#each delegationOptions() as option (option.value)}
 										<Select.Item
 											value={option.value}
@@ -565,9 +566,9 @@
 						<div class="flex items-center justify-center space-x-2">
 							<CircleAlert class="w-5 h-5 text-amber-600 dark:text-amber-400" />
 							<span class="font-medium">Database Connection Issue</span>
-							<span class="text-amber-700 dark:text-amber-300"
-								>Unable to connect to the database, please try again in a few minutes</span
-							>
+							<span class="text-amber-700 dark:text-amber-300">
+								Unable to connect to the database, please try again in a few minutes
+							</span>
 						</div>
 					</div>
 				</div>
@@ -610,8 +611,9 @@
 									</Select.Trigger>
 									<Select.Content>
 										<Select.Group>
-											<Select.Label class="px-2 py-1 text-sm font-medium">Data Sources</Select.Label
-											>
+											<Select.Label class="px-2 py-1 text-sm font-medium">
+												Data Sources
+											</Select.Label>
 											{#each data.sourceIndexes as src (src.id)}
 												<Select.Item value={String(src.id)} label={src.label}>
 													{src.label}

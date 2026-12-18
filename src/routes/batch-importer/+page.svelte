@@ -361,8 +361,9 @@
 											href="https://docs.murmurations.network/guides/import-networks.html#spreadsheet-import"
 											target="_blank"
 											class="text-primary hover:text-primary/80 underline"
-											>more details in the Docs</a
-										>. Once you have prepared your data in the right format:
+										>
+											more details in the Docs
+										</a>. Once you have prepared your data in the right format:
 									</p>
 									<ul>
 										<li>Select which index you want using the drop down at the top right</li>
@@ -399,8 +400,9 @@
 										href="https://docs.murmurations.network/guides/create-a-profile.html#_2-hosted-by-our-profile-generator"
 										target="_blank"
 										class="text-primary hover:text-primary/80 underline"
-										>See our documentation for details</a
 									>
+										See our documentation for details
+									</a>
 								</p>
 							{:else}
 								<p class="font-medium text-foreground">No saved batches found</p>
@@ -421,9 +423,9 @@
 								<div class="space-y-2">
 									<div class="flex items-center gap-2 text-sm text-muted-foreground">
 										<Hash class="h-4 w-4" />
-										<span class="font-mono text-xs bg-muted px-2 py-1 rounded"
-											>{batch.batch_id}</span
-										>
+										<span class="font-mono text-xs bg-muted px-2 py-1 rounded">
+											{batch.batch_id}
+										</span>
 									</div>
 
 									<div class="space-y-1">
@@ -484,9 +486,9 @@
 									</AlertDialog.Description>
 									<AlertDialog.Footer>
 										<AlertDialog.Cancel class="cursor-pointer">Cancel</AlertDialog.Cancel>
-										<AlertDialog.Action class="cursor-pointer" onclick={handleDeleteBatch}
-											>Continue</AlertDialog.Action
-										>
+										<AlertDialog.Action class="cursor-pointer" onclick={handleDeleteBatch}>
+											Continue
+										</AlertDialog.Action>
 									</AlertDialog.Footer>
 								</AlertDialog.Content>
 							</AlertDialog.Root>

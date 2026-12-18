@@ -281,8 +281,10 @@
 							Use <a
 								href="https://latlong.net"
 								target="_blank"
-								class="font-medium text-primary underline underline-offset-4">LatLong.net</a
-							> to pick a location, enter coordinates with decimals (e.g., 48.86124)
+								class="font-medium text-primary underline underline-offset-4"
+							>
+								LatLong.net
+							</a> to pick a location, enter coordinates with decimals (e.g., 48.86124)
 						</p>
 
 						<div class="grid gap-2">
@@ -356,8 +358,9 @@
 								<Select.Group>
 									<Select.GroupHeading>Source Index</Select.GroupHeading>
 									{#each sourceIndexOptions as option (option.url)}
-										<Select.Item value={option.url} label={option.label}>{option.label}</Select.Item
-										>
+										<Select.Item value={option.url} label={option.label}>
+											{option.label}
+										</Select.Item>
 									{/each}
 								</Select.Group>
 							</Select.Content>
@@ -377,9 +380,9 @@
 								<Select.Group>
 									<Select.GroupHeading>Schema</Select.GroupHeading>
 									{#each schemaOptions as option (option.value)}
-										<Select.Item value={option.value} label={option.label}
-											>{option.label}</Select.Item
-										>
+										<Select.Item value={option.value} label={option.label}>
+											{option.label}
+										</Select.Item>
 									{/each}
 								</Select.Group>
 							</Select.Content>
@@ -585,12 +588,13 @@
 								<p class="text-sm text-muted-foreground">
 									Search for nodes with a specific primary URL (don't include http or www, e.g., <code
 										class="relative rounded bg-muted px-[0.3rem] py-[0.2rem] font-mono text-sm"
-										>my.org</code
 									>
+										my.org
+									</code>
 									or
-									<code class="relative rounded bg-muted px-[0.3rem] py-[0.2rem] font-mono text-sm"
-										>some-host.net/my-org</code
-									>
+									<code class="relative rounded bg-muted px-[0.3rem] py-[0.2rem] font-mono text-sm">
+										some-host.net/my-org
+									</code>
 									)
 								</p>
 							</div>
